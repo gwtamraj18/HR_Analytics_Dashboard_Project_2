@@ -1,0 +1,27 @@
+HR Analytics Dashboard – Insights and Findings
+1. Project Overview
+This project focuses on analyzing employee data using Microsoft Power BI. The dashboard provides insights into employee distribution, employment status, department-wise workforce, location, job level, salary, and performance.
+2. Key Findings
+* Total Employees: 400 employees are included in the dataset.
+* Active Employees: 327 employees are currently active.
+* Exited Employees: 73 employees have exited the organization.
+* Total Departments: 6 departments are included.
+* Average Performance Rating: 3.20
+* Average Annual Salary: ₹848.39K (as displayed in the dashboard).
+3. Dashboard Analysis
+Employee Status Analysis
+The dashboard shows the distribution of active and exited employees, helping understand the current workforce.
+Department Analysis
+Employee distribution across departments helps identify how the workforce is allocated within the organization.
+Location Analysis
+The dashboard provides a comparison of employee distribution across different work locations.
+Job Level Analysis
+Employee distribution by job level helps understand the workforce structure.
+Salary and Performance Analysis
+Average annual salary and average performance rating provide an overview of employee compensation and performance.
+4. Conclusion
+The HR Analytics Dashboard provides a clear overview of employee information and workforce distribution. It helps HR managers monitor employee status, understand department-wise distribution, and review important workforce metrics.
+5. Tools Used
+* Microsoft Excel
+* Microsoft Power BI
+* GitHub
