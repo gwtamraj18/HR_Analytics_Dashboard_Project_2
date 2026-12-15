@@ -1,27 +1,26 @@
 HR Analytics Dashboard – Insights and Findings
-1. Project Overview
-This project focuses on analyzing employee data using Microsoft Power BI. The dashboard provides insights into employee distribution, employment status, department-wise workforce, location, job level, salary, and performance.
-2. Key Findings
-* Total Employees: 400 employees are included in the dataset.
-* Active Employees: 327 employees are currently active.
-* Exited Employees: 73 employees have exited the organization.
-* Total Departments: 6 departments are included.
-* Average Performance Rating: 3.20
-* Average Annual Salary: ₹848.39K (as displayed in the dashboard).
-3. Dashboard Analysis
-Employee Status Analysis
-The dashboard shows the distribution of active and exited employees, helping understand the current workforce.
-Department Analysis
-Employee distribution across departments helps identify how the workforce is allocated within the organization.
-Location Analysis
-The dashboard provides a comparison of employee distribution across different work locations.
-Job Level Analysis
-Employee distribution by job level helps understand the workforce structure.
-Salary and Performance Analysis
-Average annual salary and average performance rating provide an overview of employee compensation and performance.
-4. Conclusion
-The HR Analytics Dashboard provides a clear overview of employee information and workforce distribution. It helps HR managers monitor employee status, understand department-wise distribution, and review important workforce metrics.
-5. Tools Used
-* Microsoft Excel
-* Microsoft Power BI
-* GitHub
+HR Analytics – Insights and Findings
+1. Workforce Overview
+* Total Employees: 400
+* Active Employees: 327
+* Exited Employees: 73
+The dashboard provides an overview of the organization’s workforce and employment status.
+2. Department-wise Employee Analysis
+The department-wise chart shows how employees are distributed across different departments.
+This helps HR identify departments with higher and lower employee counts.
+3. Employment Status Analysis
+The dashboard compares active and exited employees.
+* Active employees represent the current workforce.
+* Exited employees represent employees who have left the organization.
+4. Location-wise Employee Analysis
+The location chart helps understand employee distribution across different work locations.
+5. Job Level Analysis
+The job-level chart provides an overview of employee distribution across different job levels.
+6. Key Recommendations
+* Monitor employee exits regularly.
+* Identify departments with higher employee turnover.
+* Review workforce distribution across locations.
+* Support employee retention initiatives.
+* Use workforce data for better HR planning.
+7. Conclusion
+The HR Analytics Dashboard helps understand workforce distribution, employment status, department-wise employee counts and job-level distribution. It supports HR teams in monitoring employee information and making data-driven decisions.
