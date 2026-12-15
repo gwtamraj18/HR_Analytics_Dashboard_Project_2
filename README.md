@@ -48,5 +48,31 @@ The dashboard includes the following visualizations:
 8. Conclusion
 This project demonstrates how Microsoft Power BI can be used to transform employee data into meaningful visual insights. The dashboard helps HR managers understand workforce distribution, employee status, salary information, and performance metrics.
 9. Author
-
 Created as a Power BI HR Analytics Dashboard project.
+Dashboard Features
+The HR Analytics Dashboard provides a visual overview of employee information and workforce trends.
+Key Features
+* Total Employee Count
+* Active Employee Count
+* Exited Employee Count
+* Department-wise Employee Distribution
+* Location-wise Employee Distribution
+* Employment Status Analysis
+* Job Level Analysis
+* Average Performance Rating
+* Average Annual Salary
+Interactive Filters (Slicers)
+The dashboard includes three interactive slicers:
+* Department
+* Location
+* Employment Status
+These slicers allow users to filter the dashboard and explore employee data based on their selected criteria.
+Target Audience
+* HR Managers
+* HR Analysts
+* Management Teams
+Business Benefits
+* Helps monitor employee workforce distribution.
+* Supports employee retention analysis.
+* Helps HR teams understand department-wise staffing.
+* Supports data-driven HR planning and decision-making.
