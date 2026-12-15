@@ -1,0 +1,27 @@
+HR Analytics Dashboard – Data Dictionary
+Project Overview
+This document explains the fields and columns used in the HR Employee Dataset for the HR Analytics Dashboard.
+Dataset Fields
+Column Name	Description
+EmployeeID	Unique identification number assigned to each employee.
+Department	Department in which the employee works.
+EmploymentStatus	Current employment status of the employee, such as Active or Exited.
+EmploymentType	Type of employment of the employee.
+HireDate	Date on which the employee joined the organization.
+ExitDate	Date on which the employee left the organization, if applicable.
+JobLevel	Job level or position category of the employee.
+Location	Work location of the employee.
+AnnualSalaryINR	Annual salary of the employee in Indian Rupees.
+Overtime	Indicates employee overtime information.
+PerformanceRating	Performance rating assigned to the employee.
+Purpose of the Dataset
+The dataset is used to analyze:
+* Total employee count.
+* Active and exited employees.
+* Department-wise employee distribution.
+* Employee distribution by location.
+* Job level distribution.
+* Average annual salary.
+* Employee performance ratings.
+Tool Used
+Microsoft Power BI for data visualization and HR analytics.
