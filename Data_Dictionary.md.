@@ -1,21 +1,19 @@
 HR Analytics Dashboard – Data Dictionary
-HR Analytics Dashboard – Data Dictionary
 1. Introduction
-This document describes the fields used in the HR Employee Dataset for the HR Analytics Dashboard developed using Microsoft Power BI.
-2. Dataset Fields
-Column Name	Description
-EmployeeID	Unique identification number of an employee.
-Department	Department assigned to the employee.
-EmploymentStatus	Indicates whether an employee is Active or Exited.
-EmploymentType	Type of employment.
-HireDate	Date the employee joined the organization.
-ExitDate	Date the employee left the organization, where applicable.
-JobLevel	Employee’s job level.
-Location	Employee’s work location.
-AnnualSalaryINR	Employee’s annual salary in Indian Rupees.
-Overtime	Employee overtime information.
-PerformanceRating	Employee performance rating
-3. Purpose of the Dataset
+This document describes the fields used in the HR Employee Dataset for the HR Analytics Dashboard project.
+1. Dataset Fields
+EmployeeID: Unique identification number of an employee.
+Department: Department assigned to the employee.
+EmploymentStatus: Indicates whether an employee is Active or Exited.
+EmploymentType: Type of employment.
+HireDate: Date the employee joined the organization.
+ExitDate: Date the employee left the organization, where applicable.
+JobLevel: Employee’s job level.
+Location: Employee’s work location.
+AnnualSalaryINR: Employee’s annual salary in Indian Rupees.
+Overtime: Employee overtime information.
+PerformanceRating: Employee performance rating.
+1. Purpose of the Dataset
 The dataset supports analysis of:
 * Total employee count.
 * Active and exited employees.
@@ -24,7 +22,9 @@ The dataset supports analysis of:
 * Job-level distribution.
 * Average annual salary.
 * Average performance rating.
-4. Usage
-The dataset is used in Microsoft Power BI to create KPI cards, charts, graphs and interactive slicers.
-5. Tool Used
-Microsoft Power BI
+1. Usage
+The dataset is used in Microsoft Power BI to create KPI cards, charts, graphs and interactive dashboards for HR workforce analysis.
+1. Tools Used
+* Microsoft Power BI
+* HR Employee Dataset (CSV)
+* GitHub for project documentation and version control
