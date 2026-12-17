@@ -33,6 +33,23 @@ The dashboard includes the following visualizations:
 * Employee Distribution by Job Level
 * Department-wise Employee Analysis
 * Key HR Performance Indicators
+Data Limitations
+* The analysis is based on the available HR employee dataset.
+* Findings reflect the data provided and may not represent the entire organization.
+* The dashboard presents a snapshot of workforce information.
+* Salary and performance metrics should be interpreted within the available dataset context.Data Limitations
+* The analysis is based on the available HR employee dataset.
+* Findings reflect the data provided and may not represent the entire organization.
+* The dashboard presents a snapshot of workforce information.
+* Salary and performance metrics should be interpreted within the available dataset context.
+Target Audience
+Primary User: HR Manager
+The dashboard is designed to help HR Managers:
+* Monitor employee headcount and workforce distribution.
+* Track active and exited employees.
+* Analyze department-wise and location-wise staffing.
+* Review salary and performance information.
+* Support data-driven HR planning and decision-making.
 6. Key Insights
 * The dataset contains 400 employees.
 * 327 employees are active.
