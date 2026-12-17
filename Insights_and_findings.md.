@@ -5,6 +5,13 @@ HR Analytics – Insights and Findings
 * Active Employees: 327
 * Exited Employees: 73
 The dashboard provides an overview of the organization’s workforce and employment status.
+Key Workforce Findings
+* Total workforce consists of 400 employees.
+* 327 employees are currently active.
+* 73 employees have exited the organization.
+* Active employees represent 81.75% of the workforce.
+* Exited employees represent 18.25% of the workforce.
+These figures provide an overview of the organization’s workforce status.
 2. Department-wise Employee Analysis
 The department-wise chart shows how employees are distributed across different departments.
 This helps HR identify departments with higher and lower employee counts.
@@ -22,5 +29,9 @@ The job-level chart provides an overview of employee distribution across differe
 * Review workforce distribution across locations.
 * Support employee retention initiatives.
 * Use workforce data for better HR planning.
+Data Limitations
+* The analysis is based only on the available HR dataset.
+* The findings reflect the data provided and may not represent future workforce trends.
+* The dashboard provides descriptive analysis and does not establish the causes of employee exits.
 7. Conclusion
 The HR Analytics Dashboard helps understand workforce distribution, employment status, department-wise employee counts and job-level distribution. It supports HR teams in monitoring employee information and making data-driven decisions.
